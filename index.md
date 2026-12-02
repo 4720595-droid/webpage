@@ -17,13 +17,12 @@ excerpt: ""
     <p>Esto es un parrafo de prueba</p>
     <p>Esto es un parrafo de prueba</p>
     <p>Esto es un parrafo de prueba</p>
-    <p><img class="archive__item" src="assets/images/LOGO_FP_SALCEDA9.jpg" /></p>
+    <p><img class="archive__item" src="assets/images/LOGO_FP_SALCEDA6.jpg" /></p>
     <p>Esto es un parrafo de prueba</p>
     <p>Esto es un parrafo de prueba</p>
     <p>Esto es un parrafo de prueba</p>
     <p>Esto es un parrafo de prueba</p>
      
-    Minimal Mistakes
   </section>
   
   <section class="animate-on-scroll" data-bg="#f3f3f3" style="background:#f3f3f3;">Sección 2
@@ -37,5 +36,4 @@ excerpt: ""
     <p>Esto es un parrafo de prueba</p>
     <p><img class="archive__item" src="assets/images/LOGO_FP_SALCEDA9.jpg" /></p>
     
-    Minimal Mistakes
   </section>
